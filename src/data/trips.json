@@ -1,0 +1,3662 @@
+[
+  {
+    "id": "trip-001",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 899,
+    "duration": "4 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-0/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-002",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 1124,
+    "duration": "5 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-1/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-003",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 1349,
+    "duration": "6 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-2/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-004",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 1574,
+    "duration": "7 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-3/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-005",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 1799,
+    "duration": "8 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-4/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-006",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 2024,
+    "duration": "9 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-5/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-007",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 2249,
+    "duration": "10 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-6/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-008",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 2124,
+    "duration": "11 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-7/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-009",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 2349,
+    "duration": "4 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-8/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-010",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 2574,
+    "duration": "5 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-9/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-011",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 2799,
+    "duration": "6 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-10/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-012",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 3024,
+    "duration": "7 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-11/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-013",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 1149,
+    "duration": "8 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-12/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-014",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 1374,
+    "duration": "9 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-13/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-015",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 1249,
+    "duration": "10 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-14/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-016",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 1474,
+    "duration": "11 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-15/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-017",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 1699,
+    "duration": "4 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-16/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-018",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 1924,
+    "duration": "5 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-17/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-019",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 2149,
+    "duration": "6 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-18/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-020",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 2374,
+    "duration": "7 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-19/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-021",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 2599,
+    "duration": "8 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-20/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-022",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 2474,
+    "duration": "9 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-21/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-023",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 2699,
+    "duration": "10 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-22/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-024",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 2924,
+    "duration": "11 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-23/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-025",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 1049,
+    "duration": "4 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-24/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-026",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 1274,
+    "duration": "5 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-25/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-027",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 1499,
+    "duration": "6 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-26/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-028",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 1724,
+    "duration": "7 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-27/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-029",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 1599,
+    "duration": "8 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-28/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-030",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 1824,
+    "duration": "9 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-29/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-031",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 2049,
+    "duration": "10 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-30/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-032",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 2274,
+    "duration": "11 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-31/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-033",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 2499,
+    "duration": "4 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-32/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-034",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 2724,
+    "duration": "5 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-33/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-035",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 2949,
+    "duration": "6 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-34/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-036",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 2824,
+    "duration": "7 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-35/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-037",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 949,
+    "duration": "8 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-36/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-038",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 1174,
+    "duration": "9 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-37/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-039",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 1399,
+    "duration": "10 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-38/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-040",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 1624,
+    "duration": "11 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-39/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-041",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 1849,
+    "duration": "4 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-40/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-042",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 2074,
+    "duration": "5 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-41/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-043",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 1949,
+    "duration": "6 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-42/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-044",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 2174,
+    "duration": "7 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-43/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-045",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 2399,
+    "duration": "8 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-44/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-046",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 2624,
+    "duration": "9 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-45/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-047",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 2849,
+    "duration": "10 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-46/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-048",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 3074,
+    "duration": "11 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-47/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-049",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 1199,
+    "duration": "4 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-48/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-050",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 1074,
+    "duration": "5 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-49/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-051",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 1299,
+    "duration": "6 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-50/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-052",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 1524,
+    "duration": "7 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-51/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-053",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 1749,
+    "duration": "8 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-52/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-054",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 1974,
+    "duration": "9 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-53/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-055",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 2199,
+    "duration": "10 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-54/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-056",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 2424,
+    "duration": "11 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-55/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-057",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 2299,
+    "duration": "4 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-56/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-058",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 2524,
+    "duration": "5 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-57/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-059",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 2749,
+    "duration": "6 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-58/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-060",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 2974,
+    "duration": "7 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-59/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-061",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 1099,
+    "duration": "8 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-60/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-062",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 1324,
+    "duration": "9 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-61/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-063",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 1549,
+    "duration": "10 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-62/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-064",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 1424,
+    "duration": "11 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-63/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-065",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 1649,
+    "duration": "4 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-64/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-066",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 1874,
+    "duration": "5 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-65/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-067",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 2099,
+    "duration": "6 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-66/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-068",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 2324,
+    "duration": "7 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-67/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-069",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 2549,
+    "duration": "8 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-68/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-070",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 2774,
+    "duration": "9 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-69/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-071",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 2649,
+    "duration": "10 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-70/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-072",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 2874,
+    "duration": "11 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-71/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-073",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 999,
+    "duration": "4 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-72/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-074",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 1224,
+    "duration": "5 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-73/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-075",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 1449,
+    "duration": "6 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-74/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-076",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 1674,
+    "duration": "7 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-75/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-077",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 1899,
+    "duration": "8 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-76/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-078",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 1774,
+    "duration": "9 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-77/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-079",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 1999,
+    "duration": "10 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-78/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-080",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 2224,
+    "duration": "11 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-79/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-081",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 2449,
+    "duration": "4 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-80/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-082",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 2674,
+    "duration": "5 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-81/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-083",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 2899,
+    "duration": "6 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-82/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-084",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 3124,
+    "duration": "7 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-83/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-085",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 899,
+    "duration": "8 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-84/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-086",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 1124,
+    "duration": "9 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-85/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-087",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 1349,
+    "duration": "10 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-86/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-088",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 1574,
+    "duration": "11 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-87/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-089",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 1799,
+    "duration": "4 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-88/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-090",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 2024,
+    "duration": "5 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-89/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-091",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 2249,
+    "duration": "6 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-90/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-092",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 2124,
+    "duration": "7 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-91/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-093",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 2349,
+    "duration": "8 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-92/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-094",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 2574,
+    "duration": "9 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-93/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-095",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 2799,
+    "duration": "10 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-94/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-096",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 3024,
+    "duration": "11 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-95/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-097",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 1149,
+    "duration": "4 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-96/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-098",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 1374,
+    "duration": "5 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-97/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-099",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 1249,
+    "duration": "6 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-98/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-100",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 1474,
+    "duration": "7 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-99/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-101",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 1699,
+    "duration": "8 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-100/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-102",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 1924,
+    "duration": "9 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-101/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-103",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 2149,
+    "duration": "10 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-102/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-104",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 2374,
+    "duration": "11 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-103/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-105",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 2599,
+    "duration": "4 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-104/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-106",
+    "destination": "Bali, Indonesia",
+    "tripType": "Flight + Stay",
+    "price": 2474,
+    "duration": "5 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-105/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-107",
+    "destination": "Kyoto, Japan",
+    "tripType": "Villa",
+    "price": 2699,
+    "duration": "6 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-106/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-108",
+    "destination": "Santorini, Greece",
+    "tripType": "Experience",
+    "price": 2924,
+    "duration": "7 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-107/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-109",
+    "destination": "Marrakech, Morocco",
+    "tripType": "Flight + Stay",
+    "price": 1049,
+    "duration": "8 days",
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-108/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-110",
+    "destination": "Reykjavik, Iceland",
+    "tripType": "Villa",
+    "price": 1274,
+    "duration": "9 days",
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-109/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-111",
+    "destination": "Queenstown, New Zealand",
+    "tripType": "Flight + Stay",
+    "price": 1499,
+    "duration": "10 days",
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-110/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-112",
+    "destination": "Banff, Canada",
+    "tripType": "Villa",
+    "price": 1724,
+    "duration": "11 days",
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-111/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-113",
+    "destination": "Amalfi Coast, Italy",
+    "tripType": "Experience",
+    "price": 1599,
+    "duration": "4 days",
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-112/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "sun",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "map",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "camera",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-114",
+    "destination": "Patagonia, Chile",
+    "tripType": "Flight + Stay",
+    "price": 1824,
+    "duration": "5 days",
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-113/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "map",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "camera",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "food",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "hike",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-115",
+    "destination": "Serengeti, Tanzania",
+    "tripType": "Villa",
+    "price": 2049,
+    "duration": "6 days",
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-114/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "camera",
+        "text": "Day 1: Explore local markets"
+      },
+      {
+        "day": 2,
+        "icon": "food",
+        "text": "Day 2: Cooking class"
+      },
+      {
+        "day": 3,
+        "icon": "hike",
+        "text": "Day 3: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-116",
+    "destination": "Swiss Alps",
+    "tripType": "Flight + Stay",
+    "price": 2274,
+    "duration": "7 days",
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-115/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "food",
+        "text": "Day 1: Guided nature walk"
+      },
+      {
+        "day": 2,
+        "icon": "hike",
+        "text": "Day 2: Historic district tour"
+      },
+      {
+        "day": 3,
+        "icon": "boat",
+        "text": "Day 3: Guided nature walk"
+      },
+      {
+        "day": 4,
+        "icon": "culture",
+        "text": "Day 4: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-117",
+    "destination": "Maldives Atolls",
+    "tripType": "Villa",
+    "price": 2499,
+    "duration": "8 days",
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-116/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "hike",
+        "text": "Day 1: Sunset viewpoint"
+      },
+      {
+        "day": 2,
+        "icon": "boat",
+        "text": "Day 2: Coastal excursion"
+      },
+      {
+        "day": 3,
+        "icon": "culture",
+        "text": "Day 3: Sunset viewpoint"
+      }
+    ]
+  },
+  {
+    "id": "trip-118",
+    "destination": "Lisbon, Portugal",
+    "tripType": "Experience",
+    "price": 2724,
+    "duration": "9 days",
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-117/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "boat",
+        "text": "Day 1: Cooking class"
+      },
+      {
+        "day": 2,
+        "icon": "culture",
+        "text": "Day 2: Explore local markets"
+      },
+      {
+        "day": 3,
+        "icon": "spa",
+        "text": "Day 3: Cooking class"
+      },
+      {
+        "day": 4,
+        "icon": "sun",
+        "text": "Day 4: Explore local markets"
+      }
+    ]
+  },
+  {
+    "id": "trip-119",
+    "destination": "Cappadocia, Turkey",
+    "tripType": "Flight + Stay",
+    "price": 2949,
+    "duration": "10 days",
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-118/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "culture",
+        "text": "Day 1: Historic district tour"
+      },
+      {
+        "day": 2,
+        "icon": "spa",
+        "text": "Day 2: Guided nature walk"
+      },
+      {
+        "day": 3,
+        "icon": "sun",
+        "text": "Day 3: Historic district tour"
+      }
+    ]
+  },
+  {
+    "id": "trip-120",
+    "destination": "Cartagena, Colombia",
+    "tripType": "Villa",
+    "price": 2824,
+    "duration": "11 days",
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-119/800/500",
+    "imageWidth": 800,
+    "imageHeight": 500,
+    "highlights": [
+      {
+        "day": 1,
+        "icon": "spa",
+        "text": "Day 1: Coastal excursion"
+      },
+      {
+        "day": 2,
+        "icon": "sun",
+        "text": "Day 2: Sunset viewpoint"
+      },
+      {
+        "day": 3,
+        "icon": "map",
+        "text": "Day 3: Coastal excursion"
+      },
+      {
+        "day": 4,
+        "icon": "camera",
+        "text": "Day 4: Sunset viewpoint"
+      }
+    ]
+  }
+]
