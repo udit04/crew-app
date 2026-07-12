@@ -10,11 +10,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AskCrewFab } from '@/components/chat/ask-crew-fab';
-import { AskCrewSheet } from '@/components/chat/ask-crew-sheet';
-import {
-  PerformanceOverlayPanel,
-  PerformanceToggleButton,
-} from '@/components/performance/performance-overlay';
+import { PerformanceOverlayDropdown } from '@/components/performance/performance-overlay';
 import { TripCard } from '@/components/trip/trip-card';
 import { Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
@@ -60,6 +56,8 @@ export function TripDiscoveryScreen() {
           }
         />
       )}
+
+      <AskCrewFab />
     </SafeAreaView>
   );
 }
