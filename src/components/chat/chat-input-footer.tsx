@@ -1,65 +1,38 @@
 import type { BottomSheetFooterProps } from '@gorhom/bottom-sheet';
-import { BottomSheetFooter, BottomSheetTextInput } from '@gorhom/bottom-sheet';
-import { memo, useCallback, useState } from 'react';
-import { Keyboard, StyleSheet, View } from 'react-native';
+import { BottomSheetFooter } from '@gorhom/bottom-sheet';
+import { memo } from 'react';
 
+import { ChatInputBar } from '@/components/chat/chat-input-bar';
 import { useTheme } from '@/hooks/use-theme';
 
 type ChatInputFooterProps = BottomSheetFooterProps & {
-  bottomInset: number;
   isStreaming: boolean;
   onSend: (text: string) => Promise<void>;
 };
 
 export const ChatInputFooter = memo(function ChatInputFooter({
-  bottomInset,
   isStreaming,
   onSend,
   ...footerProps
 }: ChatInputFooterProps) {
-  const [input, setInput] = useState('');
   const palette = useTheme();
 
-  const handleSend = useCallback(async () => {
-    const text = input.trim();
-    if (!text || isStreaming) return;
-    setInput('');
-    await onSend(text);
-    Keyboard.dismiss();
-  }, [input, isStreaming, onSend]);
-
   return (
-    <BottomSheetFooter {...footerProps} bottomInset={bottomInset}>
-      <View
-        style={[
-          styles.inputRow,
-          { borderTopColor: palette.backgroundElement, backgroundColor: palette.background },
-        ]}>
-        <BottomSheetTextInput
-          style={[styles.input, { color: palette.text, backgroundColor: palette.backgroundElement }]}
-          placeholder="Ask about your trip…"
-          placeholderTextColor={palette.textSecondary}
-          value={input}
-          onChangeText={setInput}
-          onSubmitEditing={handleSend}
-          returnKeyType="send"
-          blurOnSubmit={false}
-          editable={!isStreaming}
-        />
-      </View>
+    <BottomSheetFooter
+      {...footerProps}
+      style={{ ...styles.footer, backgroundColor: palette.background }}>
+      <ChatInputBar isStreaming={isStreaming} onSend={onSend} />
     </BottomSheetFooter>
   );
 });
 
-const styles = StyleSheet.create({
-  inputRow: {
-    borderTopWidth: StyleSheet.hairlineWidth,
-    padding: 12,
+const styles = {
+  footer: {
+    width: '100%' as const,
+    elevation: 8,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: -2 },
+    shadowOpacity: 0.08,
+    shadowRadius: 4,
   },
-  input: {
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    paddingVertical: 12,
-    fontSize: 16,
-  },
-});
+};

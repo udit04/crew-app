@@ -1,11 +1,14 @@
 import { Ionicons } from '@expo/vector-icons';
-import { router } from 'expo-router';
 import { Pressable, StyleSheet } from 'react-native';
 
-export function AskCrewFab() {
+type AskCrewFabProps = {
+  onPress: () => void;
+};
+
+export function AskCrewFab({ onPress }: AskCrewFabProps) {
   return (
     <Pressable
-      onPress={() => router.push('/ask-crew')}
+      onPress={onPress}
       style={({ pressed }) => [styles.fab, pressed && styles.pressed]}
       accessibilityRole="button"
       accessibilityLabel="Ask Crew">

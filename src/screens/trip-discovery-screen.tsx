@@ -1,5 +1,5 @@
 import { FlashList, type ListRenderItem } from '@shopify/flash-list';
-import { useCallback } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   RefreshControl,
@@ -10,6 +10,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AskCrewFab } from '@/components/chat/ask-crew-fab';
+import { AskCrewSheet, type AskCrewSheetHandle } from '@/components/chat/ask-crew-sheet';
 import { PerformanceOverlayDropdown } from '@/components/performance/performance-overlay';
 import { TripCard } from '@/components/trip/trip-card';
 import { Spacing } from '@/constants/theme';
@@ -20,6 +21,11 @@ import type { TripBundle } from '@/types/trip';
 export function TripDiscoveryScreen() {
   const { trips, status, error, reload } = useTripFeed();
   const palette = useTheme();
+  const sheetRef = useRef<AskCrewSheetHandle>(null);
+  const [isSheetOpen, setIsSheetOpen] = useState(false);
+
+  const openSheet = useCallback(() => sheetRef.current?.open(), []);
+  const handleSheetChange = useCallback((index: number) => setIsSheetOpen(index >= 0), []);
 
   const renderItem: ListRenderItem<TripBundle> = useCallback(
     ({ item }) => <TripCard trip={item} />,
@@ -57,7 +63,8 @@ export function TripDiscoveryScreen() {
         />
       )}
 
-      <AskCrewFab />
+      {!isSheetOpen ? <AskCrewFab onPress={openSheet} /> : null}
+      <AskCrewSheet ref={sheetRef} onChange={handleSheetChange} />
     </SafeAreaView>
   );
 }
