@@ -4,9 +4,9 @@ import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
 import { useColorScheme } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
-import { BottomSheetModalProvider } from '@gorhom/bottom-sheet';
 
 import { ChatSessionProvider } from '@/hooks/use-chat-session';
+import { PerformanceOverlayProvider } from '@/hooks/use-performance-overlay';
 
 export const unstable_settings = {
   anchor: 'index',
@@ -24,7 +24,7 @@ export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-        <BottomSheetModalProvider>
+          <PerformanceOverlayProvider>
             <ChatSessionProvider>
               <Stack screenOptions={{ headerShown: false }}>
                 <Stack.Screen name="index" />
@@ -38,7 +38,7 @@ export default function RootLayout() {
                 />
               </Stack>
             </ChatSessionProvider>
-        </BottomSheetModalProvider>
+          </PerformanceOverlayProvider>
       </ThemeProvider>
     </GestureHandlerRootView>
   );
