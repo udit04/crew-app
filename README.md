@@ -50,7 +50,6 @@ scripts/         CommonJS data generators
 
 ```bash
 npm install
-npm run generate:trips   # optional — regenerates src/data/trips.json
 npx expo start
 ```
 
@@ -59,12 +58,6 @@ Open on iOS simulator, Android emulator, or Expo Go.
 ### Optional: real Anthropic streaming
 
 Set `EXPO_PUBLIC_ANTHROPIC_API_KEY` in your environment. Without it, mock token-by-token responses are used.
-
-## Data generation
-
-```bash
-npm run generate:trips
-```
 
 Runs [`scripts/generate-trips.js`](scripts/generate-trips.js) — a plain CommonJS script that writes 120 trip bundles to [`src/data/trips.json`](src/data/trips.json) with remote Picsum image URLs.
 
