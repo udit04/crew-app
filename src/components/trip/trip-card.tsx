@@ -77,6 +77,8 @@ function TripCardComponent({ trip }: TripCardProps) {
         style={styles.heroImage}
         contentFit="cover"
         transition={200}
+        cachePolicy={'memory-disk'}
+        recyclingKey={trip.id}
         placeholder={{ blurhash: 'L6PZfSi_.AyE_3t7t7R**0o#DgR4' }}
       />
       <View style={styles.body}>

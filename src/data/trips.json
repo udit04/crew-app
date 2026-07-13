@@ -6,9 +6,9 @@
     "price": 899,
     "duration": "4 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-0/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-0/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -34,9 +34,9 @@
     "price": 1124,
     "duration": "5 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-1/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-1/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -67,9 +67,9 @@
     "price": 1349,
     "duration": "6 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-2/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-2/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -95,9 +95,9 @@
     "price": 1574,
     "duration": "7 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-3/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-3/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -128,9 +128,9 @@
     "price": 1799,
     "duration": "8 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-4/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-4/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -156,9 +156,9 @@
     "price": 2024,
     "duration": "9 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-5/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-5/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -189,9 +189,9 @@
     "price": 2249,
     "duration": "10 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-6/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-6/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -217,9 +217,9 @@
     "price": 2124,
     "duration": "11 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-7/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-7/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -250,9 +250,9 @@
     "price": 2349,
     "duration": "4 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-8/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-8/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -278,9 +278,9 @@
     "price": 2574,
     "duration": "5 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-9/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-9/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -311,9 +311,9 @@
     "price": 2799,
     "duration": "6 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-10/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-10/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -339,9 +339,9 @@
     "price": 3024,
     "duration": "7 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-11/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-11/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -372,9 +372,9 @@
     "price": 1149,
     "duration": "8 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-12/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-12/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -400,9 +400,9 @@
     "price": 1374,
     "duration": "9 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-13/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-13/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -433,9 +433,9 @@
     "price": 1249,
     "duration": "10 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-14/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-14/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -461,9 +461,9 @@
     "price": 1474,
     "duration": "11 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-15/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-15/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -494,9 +494,9 @@
     "price": 1699,
     "duration": "4 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-16/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-16/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -522,9 +522,9 @@
     "price": 1924,
     "duration": "5 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-17/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-17/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -555,9 +555,9 @@
     "price": 2149,
     "duration": "6 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-18/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-18/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -583,9 +583,9 @@
     "price": 2374,
     "duration": "7 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-19/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-19/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -616,9 +616,9 @@
     "price": 2599,
     "duration": "8 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-20/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-20/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -644,9 +644,9 @@
     "price": 2474,
     "duration": "9 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-21/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-21/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -677,9 +677,9 @@
     "price": 2699,
     "duration": "10 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-22/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-22/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -705,9 +705,9 @@
     "price": 2924,
     "duration": "11 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-23/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-23/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -738,9 +738,9 @@
     "price": 1049,
     "duration": "4 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-24/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-24/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -766,9 +766,9 @@
     "price": 1274,
     "duration": "5 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-25/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-25/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -799,9 +799,9 @@
     "price": 1499,
     "duration": "6 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-26/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-26/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -827,9 +827,9 @@
     "price": 1724,
     "duration": "7 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-27/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-27/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -860,9 +860,9 @@
     "price": 1599,
     "duration": "8 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-28/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-28/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -888,9 +888,9 @@
     "price": 1824,
     "duration": "9 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-29/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-29/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -921,9 +921,9 @@
     "price": 2049,
     "duration": "10 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-30/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-30/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -949,9 +949,9 @@
     "price": 2274,
     "duration": "11 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-31/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-31/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -982,9 +982,9 @@
     "price": 2499,
     "duration": "4 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-32/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-32/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1010,9 +1010,9 @@
     "price": 2724,
     "duration": "5 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-33/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-33/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1043,9 +1043,9 @@
     "price": 2949,
     "duration": "6 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-34/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-34/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1071,9 +1071,9 @@
     "price": 2824,
     "duration": "7 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-35/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-35/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1104,9 +1104,9 @@
     "price": 949,
     "duration": "8 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-36/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-36/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1132,9 +1132,9 @@
     "price": 1174,
     "duration": "9 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-37/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-37/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1165,9 +1165,9 @@
     "price": 1399,
     "duration": "10 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-38/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-38/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1193,9 +1193,9 @@
     "price": 1624,
     "duration": "11 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-39/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-39/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1226,9 +1226,9 @@
     "price": 1849,
     "duration": "4 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-40/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-40/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1254,9 +1254,9 @@
     "price": 2074,
     "duration": "5 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-41/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-41/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1287,9 +1287,9 @@
     "price": 1949,
     "duration": "6 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-42/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-42/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1315,9 +1315,9 @@
     "price": 2174,
     "duration": "7 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-43/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-43/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1348,9 +1348,9 @@
     "price": 2399,
     "duration": "8 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-44/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-44/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1376,9 +1376,9 @@
     "price": 2624,
     "duration": "9 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-45/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-45/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1409,9 +1409,9 @@
     "price": 2849,
     "duration": "10 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-46/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-46/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1437,9 +1437,9 @@
     "price": 3074,
     "duration": "11 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-47/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-47/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1470,9 +1470,9 @@
     "price": 1199,
     "duration": "4 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-48/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-48/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1498,9 +1498,9 @@
     "price": 1074,
     "duration": "5 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-49/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-49/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1531,9 +1531,9 @@
     "price": 1299,
     "duration": "6 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-50/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-50/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1559,9 +1559,9 @@
     "price": 1524,
     "duration": "7 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-51/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-51/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1592,9 +1592,9 @@
     "price": 1749,
     "duration": "8 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-52/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-52/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1620,9 +1620,9 @@
     "price": 1974,
     "duration": "9 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-53/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-53/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1653,9 +1653,9 @@
     "price": 2199,
     "duration": "10 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-54/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-54/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1681,9 +1681,9 @@
     "price": 2424,
     "duration": "11 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-55/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-55/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1714,9 +1714,9 @@
     "price": 2299,
     "duration": "4 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-56/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-56/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1742,9 +1742,9 @@
     "price": 2524,
     "duration": "5 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-57/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-57/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1775,9 +1775,9 @@
     "price": 2749,
     "duration": "6 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-58/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-58/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1803,9 +1803,9 @@
     "price": 2974,
     "duration": "7 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-59/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-59/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1836,9 +1836,9 @@
     "price": 1099,
     "duration": "8 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-60/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-60/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1864,9 +1864,9 @@
     "price": 1324,
     "duration": "9 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-61/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-61/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1897,9 +1897,9 @@
     "price": 1549,
     "duration": "10 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-62/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-62/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1925,9 +1925,9 @@
     "price": 1424,
     "duration": "11 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-63/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-63/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1958,9 +1958,9 @@
     "price": 1649,
     "duration": "4 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-64/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-64/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -1986,9 +1986,9 @@
     "price": 1874,
     "duration": "5 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-65/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-65/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2019,9 +2019,9 @@
     "price": 2099,
     "duration": "6 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-66/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-66/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2047,9 +2047,9 @@
     "price": 2324,
     "duration": "7 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-67/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-67/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2080,9 +2080,9 @@
     "price": 2549,
     "duration": "8 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-68/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-68/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2108,9 +2108,9 @@
     "price": 2774,
     "duration": "9 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-69/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-69/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2141,9 +2141,9 @@
     "price": 2649,
     "duration": "10 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-70/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-70/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2169,9 +2169,9 @@
     "price": 2874,
     "duration": "11 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-71/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-71/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2202,9 +2202,9 @@
     "price": 999,
     "duration": "4 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-72/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-72/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2230,9 +2230,9 @@
     "price": 1224,
     "duration": "5 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-73/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-73/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2263,9 +2263,9 @@
     "price": 1449,
     "duration": "6 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-74/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-74/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2291,9 +2291,9 @@
     "price": 1674,
     "duration": "7 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-75/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-75/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2324,9 +2324,9 @@
     "price": 1899,
     "duration": "8 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-76/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-76/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2352,9 +2352,9 @@
     "price": 1774,
     "duration": "9 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-77/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-77/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2385,9 +2385,9 @@
     "price": 1999,
     "duration": "10 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-78/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-78/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2413,9 +2413,9 @@
     "price": 2224,
     "duration": "11 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-79/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-79/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2446,9 +2446,9 @@
     "price": 2449,
     "duration": "4 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-80/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-80/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2474,9 +2474,9 @@
     "price": 2674,
     "duration": "5 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-81/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-81/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2507,9 +2507,9 @@
     "price": 2899,
     "duration": "6 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-82/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-82/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2535,9 +2535,9 @@
     "price": 3124,
     "duration": "7 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-83/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-83/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2568,9 +2568,9 @@
     "price": 899,
     "duration": "8 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-84/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-84/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2596,9 +2596,9 @@
     "price": 1124,
     "duration": "9 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-85/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-85/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2629,9 +2629,9 @@
     "price": 1349,
     "duration": "10 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-86/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-86/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2657,9 +2657,9 @@
     "price": 1574,
     "duration": "11 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-87/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-87/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2690,9 +2690,9 @@
     "price": 1799,
     "duration": "4 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-88/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-88/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2718,9 +2718,9 @@
     "price": 2024,
     "duration": "5 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-89/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-89/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2751,9 +2751,9 @@
     "price": 2249,
     "duration": "6 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-90/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-90/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2779,9 +2779,9 @@
     "price": 2124,
     "duration": "7 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-91/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-91/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2812,9 +2812,9 @@
     "price": 2349,
     "duration": "8 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-92/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-92/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2840,9 +2840,9 @@
     "price": 2574,
     "duration": "9 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-93/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-93/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2873,9 +2873,9 @@
     "price": 2799,
     "duration": "10 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-94/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-94/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2901,9 +2901,9 @@
     "price": 3024,
     "duration": "11 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-95/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-95/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2934,9 +2934,9 @@
     "price": 1149,
     "duration": "4 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-96/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-96/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2962,9 +2962,9 @@
     "price": 1374,
     "duration": "5 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-97/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-97/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -2995,9 +2995,9 @@
     "price": 1249,
     "duration": "6 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-98/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-98/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3023,9 +3023,9 @@
     "price": 1474,
     "duration": "7 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-99/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-99/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3056,9 +3056,9 @@
     "price": 1699,
     "duration": "8 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-100/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-100/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3084,9 +3084,9 @@
     "price": 1924,
     "duration": "9 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-101/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-101/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3117,9 +3117,9 @@
     "price": 2149,
     "duration": "10 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-102/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-102/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3145,9 +3145,9 @@
     "price": 2374,
     "duration": "11 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-103/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-103/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3178,9 +3178,9 @@
     "price": 2599,
     "duration": "4 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-104/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-104/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3206,9 +3206,9 @@
     "price": 2474,
     "duration": "5 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/bali-indonesia-105/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/bali-indonesia-105/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3239,9 +3239,9 @@
     "price": 2699,
     "duration": "6 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/kyoto-japan-106/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/kyoto-japan-106/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3267,9 +3267,9 @@
     "price": 2924,
     "duration": "7 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/santorini-greece-107/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/santorini-greece-107/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3300,9 +3300,9 @@
     "price": 1049,
     "duration": "8 days",
     "rating": 3.8,
-    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-108/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/marrakech-morocco-108/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3328,9 +3328,9 @@
     "price": 1274,
     "duration": "9 days",
     "rating": 3.9,
-    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-109/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/reykjavik-iceland-109/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3361,9 +3361,9 @@
     "price": 1499,
     "duration": "10 days",
     "rating": 4,
-    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-110/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/queenstown-new-zealand-110/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3389,9 +3389,9 @@
     "price": 1724,
     "duration": "11 days",
     "rating": 4.1,
-    "imageUrl": "https://picsum.photos/seed/banff-canada-111/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/banff-canada-111/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3422,9 +3422,9 @@
     "price": 1599,
     "duration": "4 days",
     "rating": 4.2,
-    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-112/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/amalfi-coast-italy-112/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3450,9 +3450,9 @@
     "price": 1824,
     "duration": "5 days",
     "rating": 4.3,
-    "imageUrl": "https://picsum.photos/seed/patagonia-chile-113/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/patagonia-chile-113/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3483,9 +3483,9 @@
     "price": 2049,
     "duration": "6 days",
     "rating": 4.4,
-    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-114/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/serengeti-tanzania-114/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3511,9 +3511,9 @@
     "price": 2274,
     "duration": "7 days",
     "rating": 4.5,
-    "imageUrl": "https://picsum.photos/seed/swiss-alps-115/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/swiss-alps-115/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3544,9 +3544,9 @@
     "price": 2499,
     "duration": "8 days",
     "rating": 4.6,
-    "imageUrl": "https://picsum.photos/seed/maldives-atolls-116/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/maldives-atolls-116/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3572,9 +3572,9 @@
     "price": 2724,
     "duration": "9 days",
     "rating": 4.7,
-    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-117/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/lisbon-portugal-117/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3605,9 +3605,9 @@
     "price": 2949,
     "duration": "10 days",
     "rating": 4.8,
-    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-118/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cappadocia-turkey-118/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
@@ -3633,9 +3633,9 @@
     "price": 2824,
     "duration": "11 days",
     "rating": 4.9,
-    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-119/800/500",
-    "imageWidth": 800,
-    "imageHeight": 500,
+    "imageUrl": "https://picsum.photos/seed/cartagena-colombia-119/400/240",
+    "imageWidth": 400,
+    "imageHeight": 240,
     "highlights": [
       {
         "day": 1,
