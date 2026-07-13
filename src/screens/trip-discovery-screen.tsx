@@ -64,6 +64,7 @@ export function TripDiscoveryScreen() {
       )}
 
       {!isSheetOpen ? <AskCrewFab onPress={openSheet} /> : null}
+      <PerformanceOverlayDropdown />
       <AskCrewSheet ref={sheetRef} onChange={handleSheetChange} />
     </SafeAreaView>
   );

@@ -1,56 +1,118 @@
-# Welcome to your Expo app 👋
+# Crew App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Travel discovery feed with an AI chat assistant and custom performance instrumentation — built for the Crew SDE2/3 React Native hiring assignment.
 
-## Get started
+## About
 
-1. Install dependencies
+Crew is a travel-focused AI assistant. This project implements a focused slice of the mobile experience: a high-performance trip discovery feed (100+ cards) and an **Ask Crew** bottom sheet chat, plus a custom performance overlay for FPS debugging without the React Native Dev Menu.
 
-   ```bash
-   npm install
-   ```
+## Features
 
-2. Start the app
+- **Trip Discovery Feed** — 120 mocked travel bundles with remote hero images, trip type badges, pricing, duration, ratings, and expandable day-by-day highlights
+- **Ask Crew** — draggable bottom sheet (50% / 100% snap points), session-persistent chat, mock token streaming (optional Anthropic API)
+- **Performance Overlay** — live FPS, frame drops, JS busy indicator, p50/p95/worst frame times; UI-thread sampling via Reanimated
 
-   ```bash
-   npx expo start
-   ```
+## Architecture
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+src/
+  app/           Expo Router (thin routes)
+  screens/       Screen compositions
+  components/    Presentational UI
+  hooks/         Business logic + small Context providers
+  services/      I/O (JSON load, chat streaming)
+  data/          Generated mock JSON
+  constants/     Theme, thresholds, config
+  types/         Shared TypeScript types
+  utils/         Pure helpers
+scripts/         CommonJS data generators
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Layer separation
 
-### Other setup steps
+| Layer | Responsibility |
+|-------|----------------|
+| **UI** (`screens/`, `components/`) | Render only; consume hooks |
+| **Hooks** | Orchestrate state, call services, expose Context |
+| **Services** | Load data, stream chat; no React |
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Tech stack
 
-## Learn more
+- Expo SDK 57 / React Native 0.86
+- Expo Router
+- `@shopify/flash-list` — main feed (100+ items)
+- React Native `FlatList` — nested day highlights, chat messages
+- `@gorhom/bottom-sheet` — Ask Crew sheet
+- `react-native-reanimated` — UI-thread frame sampling
+- `expo-image` — remote images with placeholders
 
-To learn more about developing your project with Expo, look at the following resources:
+## Getting started
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm install
+npm run generate:trips   # optional — regenerates src/data/trips.json
+npx expo start
+```
 
-## Join the community
+Open on iOS simulator, Android emulator, or Expo Go.
 
-Join our community of developers creating universal apps.
+### Optional: real Anthropic streaming
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Set `EXPO_PUBLIC_ANTHROPIC_API_KEY` in your environment. Without it, mock token-by-token responses are used.
+
+## Data generation
+
+```bash
+npm run generate:trips
+```
+
+Runs [`scripts/generate-trips.js`](scripts/generate-trips.js) — a plain CommonJS script that writes 120 trip bundles to [`src/data/trips.json`](src/data/trips.json) with remote Picsum image URLs.
+
+## State management
+
+No Zustand or Redux — this is a two-screen app where a global store adds indirection without benefit.
+
+| Concern | Approach |
+|---------|----------|
+| Feed loading | `useTripFeed` — service I/O boundary |
+| Card expand | Local `useState` in `TripCard` |
+| Sheet open/close | Overlay `BottomSheet` on the feed screen (imperative ref) — hardware back closes it |
+| Chat session | `ChatSessionProvider` — messages + streaming |
+| Perf overlay | `PerformanceOverlayProvider` — metrics + toggle |
+
+**Why multiple Contexts?** Each owns one concern so chat token updates do not re-render sheet-visibility or feed consumers.
+
+**Hook rule:** every hook justifies service I/O, reusable behavior (frame sampling, streaming), or Context access — no thin `useState` wrappers.
+
+## List strategy
+
+| List | Component | When |
+|------|-----------|------|
+| Main feed (120 items) | FlashList | Large, variable-height cards |
+| Day highlights (3–4) | FlatList horizontal | Small nested list |
+| Chat messages | FlatList | Small session list |
+
+## Performance overlay
+
+Tap the speedometer button (bottom-left) to toggle the overlay. Metrics are sampled on the **UI thread** via Reanimated `useFrameCallback` and bridged to React at ~3 Hz so the overlay does not skew FPS. JS thread busy state uses a separate lightweight tick probe.
+
+See [PERFORMANCE.md](PERFORMANCE.md) for methodology and benchmarks.
+
+## Known limitations
+
+- Mock chat by default; Anthropic requires API key and network
+- Web layout is functional but optimized for native scroll performance targets
+- Performance metrics require a native build / simulator (Reanimated UI thread)
+
+## Deliverables checklist
+
+- [x] Trip discovery feed with 100+ cards
+- [x] Ask Crew bottom sheet with session chat
+- [x] Custom performance overlay (no Dev Menu)
+- [x] `PERFORMANCE.md`
+- [x] Layered folder architecture + generate script
+- [ ] 2–3 min screen recording (manual submission)
+
+## Cursor skill
+
+A reusable scaffolding skill lives at `~/.cursor/skills/rn-layered-scaffold/` for future RN projects with the same layered structure.
